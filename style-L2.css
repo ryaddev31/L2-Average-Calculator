@@ -1,0 +1,288 @@
+* {
+    margin: 0;
+    border: none;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: #070b14;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 2rem 1rem 4rem 1rem;
+}
+
+header {
+    width: 100%;
+    max-width: 50rem;
+    padding-bottom: 1.5rem;
+    border-bottom: 0.01rem solid #1e2740;
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+header h1 {
+    font-family: "Lexend", sans-serif;
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 0.3rem;
+}
+
+header h1 span {
+    background: linear-gradient(90deg, #38bdf8, #818cf8);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+header p {
+    font-family: "Lexend", sans-serif;
+    font-size: 0.8rem;
+    font-weight: 300;
+    color: #5a6585;
+}
+
+.Container {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 50rem;
+    gap: 1.2rem;
+}
+
+.Sem-Val {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.Sem-Val p {
+    font-family: "Lexend", sans-serif;
+    font-size: 1rem;
+    font-weight: 200;
+    color: #5a6585;
+}
+
+.Sem-Val button {
+    padding: 0.6rem 1.2rem;
+    border-radius: 0.8rem;
+    background: #070b14;
+    color: #5a6585;
+    border: 0.01rem solid #1e2740;
+    font-family: "Lexend", sans-serif;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.Sem-Val button:hover {
+    border: 0.1rem solid #38bdf8;
+    color: #38bdf8;
+}
+
+.Sem-Val button.Actif {
+    border: 0.1rem solid #38bdf8;
+    color: #38bdf8;
+    background: rgba(56, 189, 248, 0.08);
+}
+
+.Table-Wrapper {
+    width: 100%;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    border: 0.01rem solid #1e2740 !important;
+    border-radius: 0.8rem;
+    overflow: hidden;
+    font-family: "Lexend", sans-serif;
+}
+
+table thead tr {
+    background: #0d1221;
+}
+
+table thead td {
+    padding: 0.7rem 1rem;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #5a6585;
+    text-transform: uppercase;
+    letter-spacing: 0.05rem;
+    border-bottom: 0.01rem solid #1e2740;
+}
+
+table tbody tr {
+    border-bottom: 0.01rem solid #1e2740;
+    transition: background 0.2s ease;
+}
+
+table tbody tr:last-child {
+    border-bottom: none;
+}
+
+table tbody tr:hover {
+    background: #0d1221;
+}
+
+table tbody td {
+    padding: 0.7rem 1rem;
+    font-size: 0.875rem;
+    text-align: center;
+    color: #dde3f0;
+}
+
+table tbody td:first-child {
+    text-align: left;
+    color: white;
+}
+
+table tbody input {
+    width: 3.5rem;
+    padding: 0.3rem 0.2rem;
+    border: 0.01rem solid #1e2740;
+    border-radius: 0.4rem;
+    background: #0d1221;
+    color: white;
+    font-family: "Lexend", sans-serif;
+    font-size: 0.8rem;
+    text-align: center;
+    outline: none;
+    transition: border-color 0.3s ease;
+}
+
+table tbody input::-webkit-outer-spin-button,
+table tbody input::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+}
+
+table tbody input:focus {
+    border-color: #38bdf8;
+}
+
+#Btn-Calc {
+    padding: 1rem;
+    background: linear-gradient(90deg, #38bdf8, #818cf8);
+    color: white;
+    border-radius: 1rem;
+    font-family: "Lexend", sans-serif;
+    font-weight: 700;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+#Btn-Calc:hover {
+    opacity: 0.85;
+    transform: translateY(-0.2rem);
+}
+
+.Pop-msg {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+    background: #0d1221;
+    border: 0.01rem solid #1e2740;
+    border-radius: 1rem;
+    padding: 1.5rem;
+}
+
+#Aff-Note {
+    font-family: "Manrope", sans-serif;
+    font-size: 3rem;
+    font-weight: 700;
+}
+
+#Aff-Note.ok   { color: #34d399; }
+#Aff-Note.warn { color: #fbbf24; }
+#Aff-Note.bad  { color: #f87171; }
+
+#Aff-Mention {
+    font-family: "Lexend", sans-serif;
+    font-size: 0.9rem;
+    font-weight: 600;
+    display: inline-block;
+    padding: 0.2rem 0.8rem;
+    border-radius: 2rem;
+    width: fit-content;
+}
+
+#Aff-Mention.ok   { background: rgba(52, 211, 153, 0.12); color: #34d399; }
+#Aff-Mention.warn { background: rgba(251, 191, 36, 0.12);  color: #fbbf24; }
+#Aff-Mention.bad  { background: rgba(248, 113, 113, 0.12); color: #f87171; }
+
+.Mod-Ligne {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.6rem 0;
+    border-top: 0.01rem solid #1e2740;
+}
+
+.Mod-Nom {
+    font-family: "Lexend", sans-serif;
+    font-size: 0.875rem;
+    color: #5a6585;
+}
+
+.Mod-Val {
+    font-family: "Manrope", sans-serif;
+    font-size: 0.85rem;
+    font-weight: 700;
+}
+
+.Mod-Val.ok   { color: #34d399; }
+.Mod-Val.warn { color: #fbbf24; }
+.Mod-Val.bad  { color: #f87171; }
+
+#Btn-Reset {
+    padding: 0.8rem;
+    background: transparent;
+    color: #5a6585;
+    border-top: 0.01rem solid #1e2740 !important;
+    border-radius: 0;
+    font-family: "Lexend", sans-serif;
+    font-size: 0.875rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: 0.5rem;
+}
+
+#Btn-Reset:hover {
+    color: white;
+}
+
+footer {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    margin-top: 3rem;
+}
+
+footer p {
+    font-family: "Lexend", sans-serif;
+    font-size: 0.75rem;
+    color: #3a4570;
+}
+
+.Footer-Link {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    text-decoration: none;
+    font-family: "Lexend", sans-serif;
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: #5a6585;
+    border: 0.01rem solid #1e2740;
+    border-radius: 2rem;
+    padding: 0.4rem 0.875rem;
+    transition: all 0.3s ease;
+}
+
+.Footer-Link:hover {
+    color: #38bdf8;
+    border-color: #38bdf8;
+}
